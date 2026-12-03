@@ -1,0 +1,32 @@
+{
+  "updated": "2026-12-03",
+  "pinterest_wealthiq": {
+    "scheduled_until": "2026-12-10",
+    "used": ["WQ44", "WQ45", "WQ46", "WQ48", "WQ50", "WQ51", "WQ54", "WQ58", "WQ63", "WQ65"]
+  },
+  "pinterest_moneyuncensored": {
+    "scheduled_until": "2026-12-10",
+    "used": ["set2-22", "set2-23", "set2-24", "set2-25", "set3-01", "set3-02", "set3-03", "set3-04", "set3-05", "set3-08"]
+  },
+  "tiktok_moneyuncensored": {
+    "scheduled_until": "2026-12-16",
+    "posts": [
+      {"date": "2026-12-03", "title": "money things school skips", "via": "manual (Lu)"},
+      {"date": "2026-12-04", "title": "debt traps that look harmless", "via": "manual (Lu)"},
+      {"date": "2026-12-05", "title": "what your coffee really costs", "via": "manual (Lu)"},
+      {"date": "2026-12-06", "title": "rent vs buy: what our parents got wrong", "via": "buffer-notification"},
+      {"date": "2026-12-07", "title": "15 ways to make money at 18", "via": "metricool"},
+      {"date": "2026-12-08", "title": "i checked the data so you don't have to", "via": "metricool", "note": "Backlog #5 (H23), replaces the remix"},
+      {"date": "2026-12-09", "title": "do this before you invest a single euro", "via": "metricool"},
+      {"date": "2026-12-10", "title": "the rule of 72 in 5 seconds", "via": "metricool"},
+      {"date": "2026-12-11", "title": "money advice from an 18-year-old", "via": "metricool"},
+      {"date": "2026-12-12", "title": "12 money books + 10 films", "via": "buffer-notification"},
+      {"date": "2026-12-13", "title": "money quiz: how many do you know? 🤔", "via": "buffer-notification"},
+      {"date": "2026-12-14", "title": "investing or gambling?", "via": "metricool"},
+      {"date": "2026-12-15", "title": "why most people are still broke at 25", "via": "metricool"},
+      {"date": "2026-12-16", "title": "first payslip in germany? save this", "via": "metricool"}
+    ],
+    "backlog_used": [5]
+  },
+  "metricool_posts_per_month": {"2026-12": 8}
+}
