@@ -51,3 +51,13 @@ Stand der bereits geplanten Posts: `state.json` (nach jedem Lauf aktualisieren u
 1. `state.json` aktualisieren (used-Listen, scheduled_until, Metricool-Zähler pro Monat) und mit Commit pushen.
 2. Kurzen Bericht an Lu (Deutsch): was neu geplant wurde, bis wann alles läuft, was fehlt (z. B. Bilder, die nicht im Repo sind, oder neue Notion-Inhalte nötig).
 3. Neue Bilder, die Lu später auf dem Mac erstellt, sind NICHT automatisch im Repo. Wenn Notion Pins/Posts nennt, deren Bild fehlt → im Bericht auflisten, damit Lu sie hochladen lässt.
+
+## noughts + Built Simple (Pinterest per CSV-Bulk-Upload, kein Buffer)
+
+- Diese zwei Pinterest-Accounts laufen NICHT über Buffer, sondern über Pinterests eigenen CSV-Bulk-Upload (Lu lädt die Datei am Desktop hoch: Einstellungen → Bulk create Pins).
+- Bilder: `library/pinterest-noughts/<Datei aus Notion>` und `library/pinterest-builtsimple/<id>-<slug>.jpg`.
+- Texte: Notion-Seiten „Pinterest noughts“ `4293d3c4-fbd6-8192-a0fa-decb44da656c` und „Built Simple – Pinterest Launch Kit“ `4223d3c4-fbd6-815d-a6f2-c032044534e9` (Reihenfolge = Reihenfolge auf der Seite).
+- CSV-Spalten: `Title,Media URL,Pinterest board,Thumbnail,Description,Link,Publish date,Keywords`. Publish date in **UTC** (`YYYY-MM-DDTHH:MM:SS`). Zeiten: noughts 13:00 + 20:00 UTC, Built Simple 11:30 + 18:30 UTC, 2 Pins/Tag, ab dem Tag nach `csv_until`, maximal bis Monatsende.
+- Board-Namen exakt: noughts → Mental Math Tricks, Quant Interview Prep, Math Cheat Sheets, Probability for Quant Interviews. Built Simple → Board-Titel aus der Notion-Tabelle.
+- **Wann:** Beim ersten Lauf, bei dem `csv_until` weniger als 7 Tage entfernt ist, die CSV für den nächsten Zeitraum nach `exports/<account>-<JJJJ-MM>.csv` schreiben, pushen, `state.json` aktualisieren und Lu im Bericht den Link schicken: `https://github.com/fazeblock-maker/mu-media/raw/main/exports/<datei>.csv` mit der Bitte, sie hochzuladen.
+- Fehlen Bilder (neue Pins aus Notion, die nicht in `library/` liegen) → im Bericht auflisten, nicht in die CSV aufnehmen.
