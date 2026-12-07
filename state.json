@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-07",
   "pinterest_wealthiq": {
-    "scheduled_until": "2026-12-10",
+    "scheduled_until": "2026-12-11",
     "used": [
       "WQ44",
       "WQ45",
@@ -12,11 +12,13 @@
       "WQ54",
       "WQ58",
       "WQ63",
-      "WQ65"
+      "WQ65",
+      "WQ57",
+      "WQ61"
     ]
   },
   "pinterest_moneyuncensored": {
-    "scheduled_until": "2026-12-10",
+    "scheduled_until": "2026-12-11",
     "used": [
       "set2-22",
       "set2-23",
@@ -27,11 +29,13 @@
       "set3-03",
       "set3-04",
       "set3-05",
-      "set3-08"
+      "set3-08",
+      "set3-06",
+      "set3-07"
     ]
   },
   "tiktok_moneyuncensored": {
-    "scheduled_until": "2026-12-16",
+    "scheduled_until": "2026-12-17",
     "posts": [
       {
         "date": "2026-12-03",
@@ -103,14 +107,21 @@
         "date": "2026-12-16",
         "title": "first payslip in germany? save this",
         "via": "metricool"
+      },
+      {
+        "date": "2026-12-17",
+        "title": "if you're under 25, read this",
+        "via": "metricool",
+        "note": "Backlog #1 (H11)"
       }
     ],
     "backlog_used": [
+      1,
       5
     ]
   },
   "metricool_posts_per_month": {
-    "2026-12": 8
+    "2026-12": 9
   },
   "pinterest_builtsimple": {
     "method": "csv-bulk-upload",
