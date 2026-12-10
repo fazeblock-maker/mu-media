@@ -18,7 +18,7 @@ Stand der bereits geplanten Posts: `state.json` (nach jedem Lauf aktualisieren u
   - URL-Schema: `https://raw.githubusercontent.com/fazeblock-maker/mu-media/main/library/<ordner>/<datei>`
   - `library/tiktok/<Dateiname ohne .png>.jpg` (alle TikTok-Slides als JPEG, flach, Dateiname = Name aus dem Notion-Plan)
   - `library/pinterest-wealthiq/WQxx-....png`
-  - `library/pinterest-moneyuncensored/set3-<nr>-....png` bzw. `set2-<nr>-....png`
+  - `library/pinterest-moneyuncensored/set3-<nr>-....png`, `set4-<nr>-....png` (Notion „# Set 4“) bzw. `set2-<nr>-....png`
 - **Notion** (Quelle für Texte, nur lesen, nichts löschen):
   - TikTok-Plan: Seite „Posting-Plan ab 3.12. (aktuell)“ `42b3d3c4-fbd6-81ae-9d36-fb6990117287`
   - Pinterest Wealthiq: Seite „Pinterest Wealthiq“ `4223d3c4-fbd6-80a4-bfd4-fd6e812ee737`
