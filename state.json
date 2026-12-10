@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-10",
   "pinterest_wealthiq": {
-    "scheduled_until": "2026-12-11",
+    "scheduled_until": "2026-12-13",
     "used": [
       "WQ44",
       "WQ45",
@@ -14,11 +14,15 @@
       "WQ63",
       "WQ65",
       "WQ57",
-      "WQ61"
-    ]
+      "WQ61",
+      "WQ64",
+      "WQ53",
+      "WQ62"
+    ],
+    "note": "2026-12-13 has only 1 pin (13:00): no more fresh Wealthiq pins with images in library/. WQ66-WQ90 images missing."
   },
   "pinterest_moneyuncensored": {
-    "scheduled_until": "2026-12-11",
+    "scheduled_until": "2026-12-14",
     "used": [
       "set2-22",
       "set2-23",
@@ -31,11 +35,17 @@
       "set3-05",
       "set3-08",
       "set3-06",
-      "set3-07"
+      "set3-07",
+      "set3-09",
+      "set3-10",
+      "set3-11",
+      "set3-12",
+      "set3-16",
+      "set3-17"
     ]
   },
   "tiktok_moneyuncensored": {
-    "scheduled_until": "2026-12-17",
+    "scheduled_until": "2026-12-19",
     "posts": [
       {
         "date": "2026-12-03",
@@ -113,15 +123,30 @@
         "title": "if you're under 25, read this",
         "via": "metricool",
         "note": "Backlog #1 (H11)"
+      },
+      {
+        "date": "2026-12-18",
+        "title": "money myths i stopped believing",
+        "via": "metricool",
+        "note": "Backlog #2 (H12)"
+      },
+      {
+        "date": "2026-12-19",
+        "title": "money lessons most people learn too late",
+        "via": "buffer-notification",
+        "note": "Backlog #3 (H18)"
       }
     ],
     "backlog_used": [
       1,
-      5
-    ]
+      5,
+      2,
+      3
+    ],
+    "note": "Backlog #4 (H22) blocked: slide 64-monthly-rate missing in library/tiktok. Next free day: 2026-12-20."
   },
   "metricool_posts_per_month": {
-    "2026-12": 9
+    "2026-12": 10
   },
   "pinterest_builtsimple": {
     "method": "csv-bulk-upload",
