@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "pinterest_wealthiq": {
-    "scheduled_until": "2026-12-14",
+    "scheduled_until": "2026-12-15",
     "used": [
       "WQ44",
       "WQ45",
@@ -20,9 +20,11 @@
       "WQ62",
       "WQ66",
       "WQ75",
-      "WQ72"
+      "WQ72",
+      "WQ70",
+      "WQ67"
     ],
-    "note": "WQ66-WQ90 images added to library/ on 2026-12-10. Next fresh in Notion order: WQ70, WQ76, WQ67, ... Buffer upload_asset currently fails (connector needs reconnect); create_post works with assets [{image:{url:<raw URL>, metadata:{altText}}}]."
+    "note": "WQ66-WQ90 images in library/. Next fresh in Notion order: WQ76 (better early January, may be skipped until then), WQ74, WQ73, WQ71, ... Buffer upload_asset fails (connector needs reconnect); create_post works with assets [{image:{url:<raw URL>, metadata:{altText}}}]."
   },
   "pinterest_moneyuncensored": {
     "scheduled_until": "2026-12-14",
