@@ -215,8 +215,36 @@
       "46",
       "33",
       "48",
-      "50"
-    ]
+      "50",
+      "56",
+      "52",
+      "60",
+      "51",
+      "59",
+      "55",
+      "54",
+      "53",
+      "57",
+      "58"
+    ],
+    "listen_test": {
+      "note": "Extra list pins, 1/day at 15:00 UTC, separate CSV, test whether list pins perform best",
+      "exported": "exports/builtsimple-listen-2026-12.csv",
+      "from": "2026-12-15",
+      "until": "2026-12-24",
+      "used": [
+        "56",
+        "52",
+        "60",
+        "51",
+        "59",
+        "55",
+        "54",
+        "53",
+        "57",
+        "58"
+      ]
+    }
   },
   "pinterest_noughts": {
     "method": "csv-bulk-upload",
