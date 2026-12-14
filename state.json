@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "pinterest_wealthiq": {
-    "scheduled_until": "2026-12-15",
+    "scheduled_until": "2026-12-18",
     "used": [
       "WQ44",
       "WQ45",
@@ -22,12 +22,18 @@
       "WQ75",
       "WQ72",
       "WQ70",
-      "WQ67"
+      "WQ67",
+      "WQ74",
+      "WQ73",
+      "WQ71",
+      "WQ68",
+      "WQ90",
+      "WQ77"
     ],
-    "note": "WQ66-WQ90 images in library/. Next fresh in Notion order: WQ76 (better early January, may be skipped until then), WQ74, WQ73, WQ71, ... Buffer upload_asset fails (connector needs reconnect); create_post works with assets [{image:{url:<raw URL>, metadata:{altText}}}]."
+    "note": "WQ66-WQ110 images in library/. Next fresh in Notion order: WQ76 (holiday fund, plan for early January), then group budgeting/saving/20s: WQ88, WQ80, WQ85, WQ86, WQ89, WQ91...; group investing/debt: WQ69, WQ78, WQ81, WQ79, WQ84, WQ87, WQ83, WQ82... Buffer upload_asset fails (connector needs reconnect); create_post works with assets [{image:{url:<raw URL>, metadata:{altText}}}]."
   },
   "pinterest_moneyuncensored": {
-    "scheduled_until": "2026-12-14",
+    "scheduled_until": "2026-12-18",
     "used": [
       "set2-22",
       "set2-23",
@@ -46,8 +52,17 @@
       "set3-11",
       "set3-12",
       "set3-16",
-      "set3-17"
-    ]
+      "set3-17",
+      "set3-13",
+      "set3-18",
+      "set3-14",
+      "set3-19",
+      "set3-15",
+      "set3-20",
+      "set3-21",
+      "set3-22"
+    ],
+    "note": "Next fresh: set3-23 (investing), 24 (saving), 25 (mindset -> 20s), 26 (saving), 27 (20s), 28 (debt), 29 (budgeting), 30 (investing), then set4-01..10 (all images in library/)."
   },
   "tiktok_moneyuncensored": {
     "scheduled_until": "2026-12-19",
