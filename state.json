@@ -1,7 +1,7 @@
 {
   "updated": "2026-12-17",
   "pinterest_wealthiq": {
-    "scheduled_until": "2026-12-21",
+    "scheduled_until": "2026-12-22",
     "used": [
       "WQ44",
       "WQ45",
@@ -34,12 +34,14 @@
       "WQ80",
       "WQ78",
       "WQ85",
-      "WQ81"
+      "WQ81",
+      "WQ111",
+      "WQ112"
     ],
-    "note": "WQ66-WQ110 images in library/. Next fresh in Notion order: WQ76 (holiday fund, plan for early January), then group budgeting/saving/20s: WQ86, WQ89, WQ91, WQ92...; group investing/debt: WQ79, WQ84, WQ87, WQ83, WQ82, WQ95... Buffer: create_post now needs asset ids; call upload_asset with the raw URL first (works again since 2026-12-17), then assets [{image:{id, metadata:{altText}}}]."
+    "note": "WQ66-WQ110 images in library/. Next fresh in Notion order: WQ76 (holiday fund, plan for early January), then group budgeting/saving/20s: WQ86, WQ89, WQ91, WQ92...; group investing/debt: WQ79, WQ84, WQ87, WQ83, WQ82, WQ95... Testserie WQ111-WQ115 (neue Optik, Abschnitt unten auf der Notion-Seite): WQ111 am 17.12. sofort gepostet, WQ112 am 22.12. geplant; WQ113, WQ114, WQ115 noch frei, als jeder dritte Pin einplanen (siehe AUTOMATION.md). Buffer: create_post needs asset ids; call upload_asset with the raw URL first, then assets [{image:{id, metadata:{altText}}}]."
   },
   "pinterest_moneyuncensored": {
-    "scheduled_until": "2026-12-21",
+    "scheduled_until": "2026-12-22",
     "used": [
       "set2-22",
       "set2-23",
@@ -72,9 +74,11 @@
       "set3-25",
       "set3-26",
       "set3-27",
-      "set3-28"
+      "set3-28",
+      "set5-01",
+      "set5-02"
     ],
-    "note": "Next fresh: set3-29 (budgeting), 30 (investing), then set4-01..10 (all images in library/). 12 pins left = enough through 2026-12-27, new pins needed after that."
+    "note": "Next fresh: set3-29 (budgeting), 30 (investing), then set4-01..10 (all images in library/). Testserie set5-01..05 (neue Optik, Abschnitt unten auf der Notion-Seite): set5-01 am 17.12. sofort gepostet, set5-02 am 22.12. geplant; set5-03 noch frei, set5-04 und set5-05 sind Neujahrsthemen und gehören zwischen den 28.12. und den 5.1. Als jeder dritte Pin einplanen (siehe AUTOMATION.md). Nach set4-10 werden neue normale Pins gebraucht."
   },
   "tiktok_moneyuncensored": {
     "scheduled_until": "2026-12-19",

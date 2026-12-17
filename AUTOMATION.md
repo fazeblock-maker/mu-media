@@ -34,6 +34,14 @@ Stand der bereits geplanten Posts: `state.json` (nach jedem Lauf aktualisieren u
 - Titel, Beschreibung, Alt-Text und Board 1:1 aus Notion. Kein Link setzen (Landingpage existiert noch nicht).
 - Bild-URL vorher mit HTTP-Request prüfen (muss 200 liefern). Fehlt das Bild in `library/`, Pin überspringen und im Bericht nennen.
 
+### Testserie (läuft bis etwa Ende Januar 2027)
+
+- Beide Notion-Seiten haben unten den Abschnitt „Testserie Dezember 2026“. Diese Pins haben eine andere Optik und werden gegen die normalen Pins getestet.
+- **Jeder dritte geplante Pin je Kanal kommt aus diesem Abschnitt**, in der Reihenfolge der Seite; die anderen zwei Drittel wie bisher aus dem normalen Teil. Nie zwei Testpins hintereinander.
+- Sind alle Testpins aufgebraucht, wieder nur normale Pins planen und das im Bericht erwähnen.
+- Die Testpins im Bericht einzeln nennen (ID und Datum), damit Lu sie später wiederfindet.
+- Auswertung frühestens 4 Wochen nach dem Posten. Neue Pins vorher nicht nach Impressionen beurteilen: Im Dezember kamen rund 95 % der Reichweite von Pins, die mindestens 2–3 Wochen alt waren.
+
 ## TikTok-Regeln (moneyuncensored)
 
 - 1 Post pro Tag um 18:00 Europe/Berlin, nie zwei am selben Tag.
