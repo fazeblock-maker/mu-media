@@ -186,8 +186,8 @@
   },
   "pinterest_builtsimple": {
     "method": "csv-bulk-upload",
-    "csv_until": "2026-12-26",
-    "exported": "exports/builtsimple-2026-12.csv",
+    "csv_until": "2026-12-30",
+    "exported": "exports/builtsimple-2026-12b.csv",
     "used": [
       "08",
       "24",
@@ -241,7 +241,15 @@
       "54",
       "53",
       "57",
-      "58"
+      "58",
+      "61",
+      "62",
+      "63",
+      "64",
+      "65",
+      "66",
+      "67",
+      "68"
     ],
     "listen_test": {
       "note": "Extra list pins, 1/day at 15:00 UTC, separate CSV, test whether list pins perform best",
@@ -261,7 +269,7 @@
         "58"
       ]
     },
-    "note": "All pins in Notion/library are used. No fresh pins for a CSV after 2026-12-26; new pins needed from Lu."
+    "note": "Food format test 61-68 scheduled 27.-30.12. (photo labels / photo band / breakdown / drawn control). No fresh pins for a CSV after 2026-12-30."
   },
   "pinterest_noughts": {
     "method": "csv-bulk-upload",
