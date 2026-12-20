@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-20",
   "pinterest_wealthiq": {
     "scheduled_until": "2026-12-22",
     "used": [
@@ -81,7 +81,7 @@
     "note": "Next fresh: set3-29 (budgeting), 30 (investing), then set4-01..10 (all images in library/). Testserie set5-01..05 (neue Optik, Abschnitt unten auf der Notion-Seite): set5-01 am 17.12. sofort gepostet, set5-02 am 22.12. geplant; set5-03 noch frei, set5-04 und set5-05 sind Neujahrsthemen und gehören zwischen den 28.12. und den 5.1. Als jeder dritte Pin einplanen (siehe AUTOMATION.md). Nach set4-10 werden neue normale Pins gebraucht."
   },
   "tiktok_moneyuncensored": {
-    "scheduled_until": "2026-12-19",
+    "scheduled_until": "2026-12-23",
     "posts": [
       {
         "date": "2026-12-03",
@@ -179,10 +179,10 @@
       2,
       3
     ],
-    "note": "Backlog #4 (H22) blocked: slide 64-monthly-rate missing in library/tiktok. Next free day: 2026-12-20."
+    "note": "Backlog #4 (H22) blocked: slide 64-monthly-rate missing in library/tiktok. Next free day: 2026-12-20. | 2026-12-20: 18:00 slots 20.-22.12. and 23.12. 10:00 are taken by reach-test posts (see tiktok_tests), so scheduled_until was set to 2026-12-23; next free 18:00 day: 2026-12-24. Metricool December limit (20) is used up: any December post must go via Buffer notification."
   },
   "metricool_posts_per_month": {
-    "2026-12": 17
+    "2026-12": 20
   },
   "pinterest_builtsimple": {
     "method": "csv-bulk-upload",
@@ -293,7 +293,7 @@
     ]
   },
   "tiktok_tests": {
-    "note": "Reach-test slideshows (separate scheduled task, plan: Notion 'Reichweiten-Plan ab 11.12.'). Extra posts at 10:00/12:00, independent of the 18:00 queue. Media in tiktok-tests/<date>/. All count towards the Metricool monthly limit.",
+    "note": "Reach-test slideshows (separate scheduled task, plan: Notion 'Reichweiten-Plan ab 11.12.'). Extra posts at 10:00/12:00, independent of the 18:00 queue. Media in tiktok-tests/<date>/. All count towards the Metricool monthly limit. Format H = true money story (added 2026-12-20 after the Yap stone-money video got 6 shares).",
     "posts": [
       {
         "date": "2026-12-16T12:00",
@@ -343,6 +343,55 @@
         "format": "A · L3",
         "folder": "tiktok-tests/2026-12-16/07-A-L3-is-1-million-enough",
         "via": "metricool"
+      },
+      {
+        "date": "2026-12-20T10:00",
+        "title": "he paid 10,000 bitcoin for 2 pizzas",
+        "format": "H · L3",
+        "folder": "tiktok-tests/2026-12-20/01-H-L3-bitcoin-pizza",
+        "via": "metricool"
+      },
+      {
+        "date": "2026-12-20T18:00",
+        "title": "how fast does a new car lose half its value? guess",
+        "format": "C · L4",
+        "folder": "tiktok-tests/2026-12-20/02-C-L4-new-car-half-value",
+        "via": "buffer-notification"
+      },
+      {
+        "date": "2026-12-21T10:00",
+        "title": "the janitor who secretly left $8 million",
+        "format": "H · L1",
+        "folder": "tiktok-tests/2026-12-20/03-H-L1-janitor-8-million",
+        "via": "metricool"
+      },
+      {
+        "date": "2026-12-21T18:00",
+        "title": "how to start investing with $100",
+        "format": "D · L3",
+        "folder": "tiktok-tests/2026-12-20/04-D-L3-start-investing-with-100",
+        "via": "buffer-notification"
+      },
+      {
+        "date": "2026-12-22T10:00",
+        "title": "bread cost 233 billion marks in 1923",
+        "format": "H · L2",
+        "folder": "tiktok-tests/2026-12-20/05-H-L2-bread-233-billion",
+        "via": "metricool"
+      },
+      {
+        "date": "2026-12-22T18:00",
+        "title": "is a big tax refund free money? myth vs fact",
+        "format": "F · L1",
+        "folder": "tiktok-tests/2026-12-20/06-F-L1-tax-refund-myth",
+        "via": "buffer-notification"
+      },
+      {
+        "date": "2026-12-23T10:00",
+        "title": "how to build credit at 18 (save this)",
+        "format": "E · L2",
+        "folder": "tiktok-tests/2026-12-20/07-E-L2-build-credit-at-18",
+        "via": "buffer-notification"
       }
     ]
   }
