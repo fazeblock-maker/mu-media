@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "pinterest_wealthiq": {
-    "scheduled_until": "2026-12-22",
+    "scheduled_until": "2026-12-25",
     "used": [
       "WQ44",
       "WQ45",
@@ -36,12 +36,19 @@
       "WQ85",
       "WQ81",
       "WQ111",
-      "WQ112"
+      "WQ112",
+      "WQ79",
+      "WQ84",
+      "WQ113",
+      "WQ86",
+      "WQ87",
+      "WQ114",
+      "WQ83"
     ],
-    "note": "WQ66-WQ110 images in library/. Next fresh in Notion order: WQ76 (holiday fund, plan for early January), then group budgeting/saving/20s: WQ86, WQ89, WQ91, WQ92...; group investing/debt: WQ79, WQ84, WQ87, WQ83, WQ82, WQ95... Testserie WQ111-WQ115 (neue Optik, Abschnitt unten auf der Notion-Seite): WQ111 am 17.12. sofort gepostet, WQ112 am 22.12. geplant; WQ113, WQ114, WQ115 noch frei, als jeder dritte Pin einplanen (siehe AUTOMATION.md). Buffer: create_post needs asset ids; call upload_asset with the raw URL first, then assets [{image:{id, metadata:{altText}}}]."
+    "note": "WQ66-WQ110 images in library/. 2026-12-21 run: filled 22.12 20:30 gap + 23.-25.12 (WQ79, WQ84, WQ113 test, WQ86, WQ87, WQ114 test, WQ83). Next fresh in Notion order: WQ76 (holiday fund, plan for early January), group budgeting/saving/20s/mindset: WQ89, WQ91, WQ92, WQ93, WQ94...; group investing/debt: WQ82, WQ95, WQ96, WQ97... Testserie: WQ111 (17.12.), WQ112 (22.12.), WQ113 (23.12. 20:30), WQ114 (25.12. 13:00) scheduled; only WQ115 left. Test counter: next test pin is the 3rd new pin after 25.12 13:00, i.e. pin #3 of the next run (25.12 20:30 was normal = #1 since last test). Buffer: create_post needs asset ids; call upload_asset with the raw URL first, then assets [{image:{id, metadata:{altText}}}]."
   },
   "pinterest_moneyuncensored": {
-    "scheduled_until": "2026-12-22",
+    "scheduled_until": "2026-12-25",
     "used": [
       "set2-22",
       "set2-23",
@@ -76,9 +83,16 @@
       "set3-27",
       "set3-28",
       "set5-01",
-      "set5-02"
+      "set5-02",
+      "set3-29",
+      "set3-30",
+      "set5-03",
+      "set4-01",
+      "set4-03",
+      "set4-02",
+      "set4-04"
     ],
-    "note": "Next fresh: set3-29 (budgeting), 30 (investing), then set4-01..10 (all images in library/). Testserie set5-01..05 (neue Optik, Abschnitt unten auf der Notion-Seite): set5-01 am 17.12. sofort gepostet, set5-02 am 22.12. geplant; set5-03 noch frei, set5-04 und set5-05 sind Neujahrsthemen und gehören zwischen den 28.12. und den 5.1. Als jeder dritte Pin einplanen (siehe AUTOMATION.md). Nach set4-10 werden neue normale Pins gebraucht."
+    "note": "2026-12-21 run: filled 22.12 21:30 gap + 23.-25.12 (set3-29, set3-30, set5-03 test, set4-01, set4-03, set4-02, set4-04). Next fresh: set4-05 (debt), set4-06 (budgeting), set4-07 (20s), set4-08 (saving), set4-09 (finance), set4-10 (investing); after set4-10 new normal pins are needed. Testserie: set5-01 (17.12.), set5-02 (22.12.), set5-03 (23.12. 21:30) done; set5-04 and set5-05 (New Year themes) belong between 28.12. and 5.1. -> next run: first test slot on/after 28.12. 25.12 15:00 would have been a test slot but no test pin fit before 28.12, so a normal pin was used; normal pins since last test: 25.12 15:00, 25.12 21:30 (+24.12 x2) -> next new pin can be a test pin if it falls on/after 28.12."
   },
   "tiktok_moneyuncensored": {
     "scheduled_until": "2026-12-23",
