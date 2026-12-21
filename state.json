@@ -45,7 +45,7 @@
       "WQ114",
       "WQ83"
     ],
-    "note": "WQ66-WQ110 images in library/. 2026-12-21 run: filled 22.12 20:30 gap + 23.-25.12 (WQ79, WQ84, WQ113 test, WQ86, WQ87, WQ114 test, WQ83). Next fresh in Notion order: WQ76 (holiday fund, plan for early January), group budgeting/saving/20s/mindset: WQ89, WQ91, WQ92, WQ93, WQ94...; group investing/debt: WQ82, WQ95, WQ96, WQ97... Testserie: WQ111 (17.12.), WQ112 (22.12.), WQ113 (23.12. 20:30), WQ114 (25.12. 13:00) scheduled; only WQ115 left. Test counter: next test pin is the 3rd new pin after 25.12 13:00, i.e. pin #3 of the next run (25.12 20:30 was normal = #1 since last test). Buffer: create_post needs asset ids; call upload_asset with the raw URL first, then assets [{image:{id, metadata:{altText}}}]."
+    "note": "WQ66-WQ110 images in library/. 2026-12-21 run: filled 22.12 20:30 gap + 23.-25.12 (WQ79, WQ84, WQ113 test, WQ86, WQ87, WQ114 test, WQ83). Next fresh in Notion order: WQ76 (holiday fund, plan for early January), group budgeting/saving/20s/mindset: WQ89, WQ91, WQ92, WQ93, WQ94...; group investing/debt: WQ82, WQ95, WQ96, WQ97... Testserie: WQ111 (17.12.), WQ112 (22.12.), WQ113 (23.12. 20:30), WQ114 (25.12. 13:00) scheduled; only WQ115 left. Test counter: last test pin 25.12 13:00, then 25.12 20:30 normal -> next run: 26.12 13:00 normal, 26.12 20:30 = WQ115 (last test pin). Buffer: create_post needs asset ids; call upload_asset with the raw URL first, then assets [{image:{id, metadata:{altText}}}]."
   },
   "pinterest_moneyuncensored": {
     "scheduled_until": "2026-12-25",
