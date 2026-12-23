@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-23",
   "pinterest_wealthiq": {
     "scheduled_until": "2026-12-25",
     "used": [
@@ -95,7 +95,7 @@
     "note": "2026-12-21 run: filled 22.12 21:30 gap + 23.-25.12 (set3-29, set3-30, set5-03 test, set4-01, set4-03, set4-02, set4-04). Next fresh: set4-05 (debt), set4-06 (budgeting), set4-07 (20s), set4-08 (saving), set4-09 (finance), set4-10 (investing); after set4-10 new normal pins are needed. Testserie: set5-01 (17.12.), set5-02 (22.12.), set5-03 (23.12. 21:30) done; set5-04 and set5-05 (New Year themes) belong between 28.12. and 5.1. -> next run: first test slot on/after 28.12. 25.12 15:00 would have been a test slot but no test pin fit before 28.12, so a normal pin was used; normal pins since last test: 25.12 15:00, 25.12 21:30 (+24.12 x2) -> next new pin can be a test pin if it falls on/after 28.12."
   },
   "tiktok_moneyuncensored": {
-    "scheduled_until": "2026-12-23",
+    "scheduled_until": "2026-12-26",
     "posts": [
       {
         "date": "2026-12-03",
@@ -193,7 +193,7 @@
       2,
       3
     ],
-    "note": "Backlog #4 (H22) blocked: slide 64-monthly-rate missing in library/tiktok. Next free day: 2026-12-20. | 2026-12-20: 18:00 slots 20.-22.12. and 23.12. 10:00 are taken by reach-test posts (see tiktok_tests), so scheduled_until was set to 2026-12-23; next free 18:00 day: 2026-12-24. Metricool December limit (20) is used up: any December post must go via Buffer notification."
+    "note": "Backlog #4 (H22) blocked: slide 64-monthly-rate missing in library/tiktok. Next free day: 2026-12-20. | 2026-12-20: 18:00 slots 20.-22.12. and 23.12. 10:00 are taken by reach-test posts (see tiktok_tests), so scheduled_until was set to 2026-12-23; next free 18:00 day: 2026-12-24. Metricool December limit (20) is used up: any December post must go via Buffer notification. | 2026-12-23: reach-test run took the 18:00 slots 23.-26.12. (plus 10:00 on 24.-26.12.), all as Buffer notification because the Metricool December limit is used up; scheduled_until set to 2026-12-26, next free 18:00 day: 2026-12-27."
   },
   "metricool_posts_per_month": {
     "2026-12": 20
@@ -406,6 +406,62 @@
         "format": "E · L2",
         "folder": "tiktok-tests/2026-12-20/07-E-L2-build-credit-at-18",
         "via": "buffer-notification"
+      },
+      {
+        "date": "2026-12-23T18:00",
+        "title": "apple had a third co-founder. he sold his 10% for $800",
+        "format": "H · L2",
+        "folder": "tiktok-tests/2026-12-23/01-H-L2-apple-cofounder-800",
+        "via": "buffer-notification",
+        "buffer_id": "6b2b158aa30292cd83351d18"
+      },
+      {
+        "date": "2026-12-24T10:00",
+        "title": "do college grads really earn $1 million more? i checked",
+        "format": "A · L1",
+        "folder": "tiktok-tests/2026-12-23/02-A-L1-college-1-million",
+        "via": "buffer-notification",
+        "buffer_id": "6b2b158be4cc67a486d17a2b"
+      },
+      {
+        "date": "2026-12-24T18:00",
+        "title": "pepsi said a fighter jet cost 7,000,000 points",
+        "format": "H · L4",
+        "folder": "tiktok-tests/2026-12-23/03-H-L4-pepsi-harrier-jet",
+        "via": "buffer-notification",
+        "buffer_id": "6b2b15bd0e2d6912ecbc263a"
+      },
+      {
+        "date": "2026-12-25T10:00",
+        "title": "does checking your credit score lower it? myth vs fact",
+        "format": "F · L3",
+        "folder": "tiktok-tests/2026-12-23/04-F-L3-checking-credit-score-myth",
+        "via": "buffer-notification",
+        "buffer_id": "6b2b15bee4cc67a486d1873d"
+      },
+      {
+        "date": "2026-12-25T18:00",
+        "title": "he threw away a hard drive with 8,000 bitcoin on it",
+        "format": "H · L1",
+        "folder": "tiktok-tests/2026-12-23/05-H-L1-hard-drive-8000-bitcoin",
+        "via": "buffer-notification",
+        "buffer_id": "6b2b15dcc966e5f43cf4a741"
+      },
+      {
+        "date": "2026-12-26T10:00",
+        "title": "how to read your first paycheck (save this)",
+        "format": "E · L3",
+        "folder": "tiktok-tests/2026-12-23/06-E-L3-read-your-first-paycheck",
+        "via": "buffer-notification",
+        "buffer_id": "6b2b15f5a7f3c17585a4cf8e"
+      },
+      {
+        "date": "2026-12-26T18:00",
+        "title": "$1 in US stocks in 1900. guess what it's worth now",
+        "format": "C · L2",
+        "folder": "tiktok-tests/2026-12-23/07-C-L2-1-dollar-stocks-1900",
+        "via": "buffer-notification",
+        "buffer_id": "6b2b15f626d3a0dbe550b322"
       }
     ]
   }
